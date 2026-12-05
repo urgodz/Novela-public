@@ -1,0 +1,16 @@
+# Кэш редактора Godot
+.godot/
+*.translation
+
+# Сам движок лежит в папке проекта и весит 179 МБ — в репозиторий не идёт.
+# Скачивается с godotengine.org/download/windows (версия 4.7.x).
+Godot_v*.exe
+
+# Сборки и временные файлы
+build/
+export_presets.cfg
+
+# Системное
+Thumbs.db
+desktop.ini
+.DS_Store
